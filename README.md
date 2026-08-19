@@ -252,6 +252,7 @@ reveals prevalent accessibility gaps in U.S. cities [[paper]](https://doi.org/10
   - GATSim (`liu2025gatsim`) GATSim: Urban Mobility Simulation with Generative Agents. arXiv preprint arXiv:2506.23306, 2025. [[paper]](https://arxiv.org/abs/2506.23306) [[code]](https://github.com/qiliuchn/gatsim)
   - MobAgent (`li2024more`) Be more real: Travel diary generation using llm agents and individual profiles. arXiv preprint arXiv:2407.18932, 2024. [[paper]](https://arxiv.org/abs/2407.18932)
   - CitySim (`bougie2025citysim`) CitySim: Modeling Urban Behaviors and City Dynamics with Large-Scale LLM-Driven Agent Simulation. EMNLP, 2025. [[paper]](https://arxiv.org/abs/2506.21805)
+  - CityReal (`bougie2026cityreal`) CityReal: Human-Aligned Urban Behavior and City Dynamics Simulation with Large-Scale LLM Agents. arXiv, 2026. [[paper]](https://arxiv.org/abs/2608.16897)
   - TravelPlanner (`xie2024travelplanner`) Travelplanner: A benchmark for real-world planning with language agents. arXiv preprint arXiv:2402.01622, 2024. [[paper]](https://arxiv.org/abs/2402.01622) [[code]](https://osu-nlp-group.github.io/TravelPlanner)
   - IDM-GPT (`yang2025independent`) Independent mobility gpt (idm-gpt): A self-supervised multi-agent large language model framework for customized traffic mobility analysis using machine learning models. arXiv preprint arXiv:2502.18652, 2025. [[paper]](https://arxiv.org/abs/2502.18652)
 
